@@ -1,6 +1,6 @@
 <?php
 
 return [
-    'release' => 'v1',
+    'release' => 'v2',
     'test_api_secret_configured' => ! empty(env('TEST_API_SECRET')),
 ];
