@@ -80,3 +80,7 @@ Route::get('/status.json', static function () use ($buildDiagnostics) {
 
     return response()->json($data);
 });
+
+Route::get('/up', static function () {
+    return response('Intentional unhealthy candidate (500)', 500);
+});
